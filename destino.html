@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" />
+    <link rel="stylesheet" href="destino.css">
+    <title>Mountain</title>
+</head>
+<body>
+    <section class="inicio" id="inicio">
+        <div class="fondo-cielo"></div>
+        <div class="fondo-img"></div>
+        <div class="contenido-seccion">
+            <header>
+                <nav>
+                    <a href="index.html">
+                        <i class="fa-solid fa-map-location-dot"></i> EXPLOBOL
+                    </a>
+                    <a href="index.html">Inicio</a>
+                    <a href="destino.html">Destinos</a> 
+                    <a href="#contacto">Contactanos</a>
+                    <a href="#">Ingresar</a>
+                    <a href="#">Registrarte</a>
+                </nav>
+        <section class="destinos" id="destino">
+        <center><h2 class="titulo-lugares">DESTINOS</h2></center>
+        <div class="carousel-wrapper">
+        <button class="flecha-nav flecha-izq" onclick="document.getElementById('slider').scrollLeft -= 350">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <div class="contenedor-grid" id="slider">
+            <div class="tarjeta">
+                <div class="imagen-contenedor">
+                    <img src="img/uyuni.webp" alt="Salar de Uyuni">
+                    <span class="precio">Bs. 1700</span>
+                </div>
+                <div class="info-tarjeta">
+                    <h3>Salar de Uyuni - Potosi</h3>
+                    <p class="descripcion">Explora el espejo natural más grande del mundo. Un paisaje blanco infinito.</p>
+                    <div class="detalles-reserva">
+                        <button class="btn-detalles">Descripcion</button>
+                        <button class="btn-reservar">Reservar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="tarjeta">
+                <div class="imagen-contenedor">
+                    <img src="img/copacabana.jpg" alt="Copacabana">
+                    <span class="precio">Bs. 1200</span>
+                </div>
+                <div class="info-tarjeta">
+                    <h3>Copacabana - La Paz</h3>
+                    <p class="descripcion">El santuario a orillas del lago sagrado. Un destino mágico donde la devoción, las islas flotantes y los atardeceres dorados se encuentran a 3,800 metros de altura.</p>
+                    <div class="detalles-reserva">
+                        <button class="btn-detalles">Descripcion</button>
+                        <button class="btn-reservar">Reservar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="tarjeta">
+                <div class="imagen-contenedor">
+                    <img src="img/redentor.jpg" alt="Cristo de la Concordia">
+                    <span class="precio">Bs. 1350</span>
+                </div>
+                <div class="info-tarjeta">
+                    <h3>Cristo de la Concordia - Cochabamba</h3>
+                    <p class="descripcion">Ubicado en la cima del Cerro San Pedro, es una de las estatuas de Cristo más grandes del mundo. Ofrece una vista panorámica espectacular de 360° de todo el valle cochabambino</p>
+                    <div class="detalles-reserva">
+                        <button class="btn-detalles">Descripcion</button>
+                        <button class="btn-reservar">Reservar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="tarjeta">
+                <div class="imagen-contenedor">
+                    <img src="img/libertad.jpg" alt="Casa de la Libertad">
+                    <span class="precio">Bs. 1100</span>
+                </div>
+                <div class="info-tarjeta">
+                    <h3>Casa de la Libertad - Sucre</h3>
+                    <p class="descripcion">El corazón de la historia boliviana. Un majestuoso edificio colonial donde se firmó el Acta de Independencia, rodeado de la arquitectura blanca más bella de América.</p>
+                    <div class="detalles-reserva">
+                        <button class="btn-detalles">Descripcion</button>
+                        <button class="btn-reservar">Reservar</button>
+                    </div>
+                </div>
+            </div>
+                        <div class="tarjeta">
+                <div class="imagen-contenedor">
+                    <img src="img/vino.jpg" alt="La Ruta del Vino">
+                    <span class="precio">Bs. 1300</span>
+                </div>
+                <div class="info-tarjeta">
+                    <h3>La Ruta del Vino - Tarija</h3>
+                    <p class="descripcion">El sabor del valle. Recorre los viñedos más altos del mundo, descubre bodegas coloniales y disfruta del maridaje perfecto entre vinos premiados y la hospitalidad chapaca.</p>
+                    <div class="detalles-reserva">
+                        <button class="btn-detalles">Descripcion</button>
+                        <button class="btn-reservar">Reservar</button>
+                    </div>
+                </div>
+            </div>
+                        <div class="tarjeta">
+                <div class="imagen-contenedor">
+                    <img src="img/samaipata.jpg" alt="Samaipata">
+                    <span class="precio">Bs. 1500</span>
+                </div>
+                <div class="info-tarjeta">
+                    <h3>Samaipata - Santa Cruz</h3>
+                    <p class="descripcion">Donde los Andes se encuentran con la Amazonía. Descubre la roca esculpida más grande del mundo, un sitio arqueológico misterioso declarado Patrimonio de la Humanidad.</p>
+                    <div class="detalles-reserva">
+                        <button class="btn-detalles">Descripcion</button>
+                        <button class="btn-reservar">Reservar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="flecha-nav flecha-der" onclick="document.getElementById('slider').scrollLeft += 350">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+        </div>
+    </section>
+            </header>
+        </div>
+    </section>
+    
+<!-- Modal de Inicio de Sesión -->
+<div id="loginModal2" style="display:none;">
+    <div class="modal-fondo">
+        <div class="modal-contenido">
+            <h2>Inicio de Sesión</h2>
+            <input type="text" id="usuarioLogin" placeholder="Nombre">
+            <input type="text" id="paisLogin" placeholder="Pais">
+            <input type="date" id="fecha" placeholder="Fecha">
+            <input type="text" id="CorreoElectronicoLogin" placeholder="Correo Electronico">
+            <button id="Enviar">Reservar</button>
+            <button id="cerrarLogin2">Cancelar</button>
+        </div>
+    </div>
+</div>
+
+    <script src="destino.js"></script>
+</body>
+</html>

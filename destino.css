@@ -1,0 +1,271 @@
+/* IMPORTACIÓN DE FUENTES */
+@import url('https://fonts.googleapis.com/css2?family=Finger+Paint&family=Londrina+Solid:wght@300;400&family=Montserrat:wght@300;400;700&display=swap');
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    height: 100vh;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* SECCION INICIO */
+.inicio {
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.inicio .fondo-cielo {
+    position: absolute;
+    width: 100%;
+    background: url(img/cielo.png);
+    background-size: cover;
+    height: 85%;
+    z-index: -10;
+}
+
+header {
+    padding: 50px 20px;
+    z-index: 100;
+    position: relative;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-family: 'Londrina Solid';
+}
+
+header nav a {
+    text-decoration: none;
+    color: #334755;
+    font-size: 20px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: #ff6600;
+}
+
+header nav a i {
+    font-size: 30px;
+    color: #ff6600;
+    margin-right: 8px;
+}
+
+/* SECCION LUGARES (GRID DE TARJETAS) */
+.lugares {
+    padding: 80px 0; /* Eliminamos padding lateral para que el fondo abarque todo */
+    text-align: center;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+}
+
+.titulo-lugares {
+    font-family: 'Londrina Solid';
+    font-size: 8rem;
+    color: #334755; /* Blanco para resaltar sobre el fondo colorido */
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    letter-spacing: 5px;
+    margin-bottom: 50px;
+    text-transform: uppercase;
+}
+
+/* CONTENEDOR DEL CARRUSEL */
+.carousel-wrapper {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 5%;
+    overflow: visible; /* 🔥 permite ver flechas */
+}
+
+/* CAMBIO DE GRID A FLEX PARA EL DESLIZAMIENTO */
+.contenedor-grid {
+    display: flex; /* Cambiado de grid a flex */
+    overflow-x: auto; /* Permite el deslizamiento horizontal */
+    scroll-behavior: smooth;
+    gap: 30px;
+    padding: 20px 10px;
+    width: 100%;
+    scrollbar-width: none; /* Oculta scrollbar en Firefox */
+}
+
+.contenedor-grid::-webkit-scrollbar {
+    display: none; /* Oculta scrollbar en Chrome/Safari */
+}
+
+/* AJUSTE DE TARJETA PARA EL CARRUSEL */
+.tarjeta {
+    min-width: 280px;
+    max-width: 280px;  /* 🔥 clave */
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+    flex-shrink: 0;
+}
+
+.imagen-contenedor {
+    width: 100%;
+    aspect-ratio: 1 / 1; /* 🔥 CUADRADA */
+    overflow: hidden;
+    position: relative;
+}
+
+.imagen-contenedor img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;    /* Llena el espacio sin deformarse */
+    object-position: center; 
+    transition: transform 0.5s ease;
+    display: block;
+}
+
+.tarjeta:hover .imagen-contenedor img {
+    transform: scale(1.1); /* Efecto zoom al pasar el mouse */
+}
+
+.precio {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #ff6600;
+    color: #fff;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    z-index: 5;
+}
+
+/* ESTILO DE LAS FLECHAS */
+.flecha-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.9);
+    color: #334755;
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 200;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    transition: 0.3s;
+}
+
+.flecha-nav:hover {
+    background: #ff6600;
+    color: white;
+}
+
+.flecha-izq { left: 20px; }
+.flecha-der { right: 20px; }
+
+.info-tarjeta h3 {
+    text-align: center;
+    font-size: 1.2rem;
+    margin: 15px 10px;
+    color: #334755;
+}
+
+.descripcion {
+    display: none;
+    text-align: justify;
+    font-size: 0.95rem;
+    color: #555;
+    margin: 10px 15px;
+    line-height: 1.5;
+}
+
+.detalles-reserva {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 15px 0 20px;
+}
+
+/* ESTILO GENERAL DE BOTONES */
+.btn-detalles,
+.btn-reservar {
+    padding: 12px 22px;
+    font-size: 0.95rem;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* BOTÓN VER DETALLES */
+.btn-detalles {
+    background: #334755;
+    color: white;
+}
+
+.btn-detalles:hover {
+    background: #ff6600;
+}
+
+/* BOTÓN RESERVAR */
+.btn-reservar {
+    background: #ff6600;
+    color: white;
+}
+
+.btn-reservar:hover {
+    background: #cc5200;
+}
+
+.modal-fondo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-contenido {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+}
+.modal-contenido input {
+    width: 90%;
+    padding: 8px;
+    margin: 8px 0;
+}
+.modal-contenido button {
+    padding: 8px 12px;
+    margin: 5px;
+}
+

@@ -1,0 +1,180 @@
+/* importamos las fuentes */
+@import url('https://fonts.googleapis.com/css2?family=Finger+Paint&family=Londrina+Solid:wght@300;400&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    height: 100vh;
+}
+.inicio{
+    height: 100%;
+
+header nav a i {
+    color: #ff6600 !important;
+    margin-right: 8px;
+    display: inline-block; 
+}
+
+}
+.inicio .fondo-cielo{
+    position: absolute;
+    width: 100%;
+    background: linear-gradient(rgba(255,255,255,0) 80%, rgba(255,255,255,1)),
+    url(img/cielo.png);
+    background-size: cover;
+    height: 85%;
+    z-index: -10;
+}
+.inicio .fondo-img{
+    background: url(img/inicio1.png);
+    background-size: contain;
+    background-position: bottom;
+    position: absolute;
+    background-repeat: no-repeat;
+    top: 15%;
+    height: 70%;
+    width: 55%;
+    z-index: 5;
+}
+.inicio .contenido-seccion{
+    max-width: 1200px;
+    margin: auto;
+}
+.inicio .contenido-seccion header{
+    padding: 50px 20px;
+    z-index: 100;
+    position: relative;
+
+}
+.inicio .contenido-seccion header nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-family: 'Londrina Solid';
+}
+.inicio .contenido-seccion header nav a{
+    text-decoration: none;
+    color: #334755;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+.inicio .contenido-seccion header nav a i{
+    font-size: 30px;
+}
+.titulo{
+    font-family: 'Finger Paint';
+    text-align: right;
+    padding-right: 5%;
+    margin-left: 45%;
+    font-size: 10rem;
+    color: #334755;
+    position: relative;
+}
+/* SECCION TOURS */
+.tours{
+    text-align: center;
+    max-width: 1100px;
+    margin: auto;
+    background: #ffffff;
+    margin-top: 0;
+    z-index: 100;
+}
+h2{
+    color: #334755;
+    font-size: 20px;
+    font-family: 'Londrina Solid';
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+.tours > p{
+    color: #666;
+    line-height: 35px;
+    font-size: 20px;
+}
+.tours .fila{
+    display: flex;
+    margin-top: 30px;
+    justify-content: space-between;
+}
+.tours .fila .col{
+    width: 30%;
+
+}
+.tours .fila i{
+    font-size: 35px;
+    color: #334755;
+    display: inline-block;
+}
+.tours .fila p{
+    color: #666;
+    font-size: 18px;
+    margin-top: 15px;
+    line-height: 25px;
+}
+/* SECCION INFO */
+.info{
+    position: relative;
+}
+.info img{
+    width: 70%;
+}
+.info .texto{
+    background: rgba(255,255,255,.7);
+    max-width: 400px;
+    padding: 30px;
+    position: absolute;
+    top: 50%;
+    right: 100px;
+    transform: translateY(-50%);
+}
+.info .texto p{
+    margin: 10px 0;
+    color: #666;
+    font-size: 18px;
+    margin-top: 15px;
+    line-height: 25px;
+    text-align: justify;
+}
+.info .texto button{
+    background-color: #fff;
+    border: none;
+    border: 2px solid #334755;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    color: #666;
+    margin-top: 40px;
+    cursor: pointer;
+}
+/* SECCION DESCUBRIR */
+.dds{
+    font-family: 'Finger Paint';
+    padding-right: 5%;
+    font-size: 8rem;
+    text-align: center;
+    color: #334755;
+    position: relative;
+}
+.descubrir .contenido-seccion{
+    position: relative;
+}
+.descubrir .contenido-seccion img{
+    width: 100%;
+}
+/* SECCION CONTACTO */
+
+.contacto h2 {
+    text-align: center;
+    color: #334755;
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+.columna-info {
+    flex: 0.8;
+}
+.info-item {
+    margin-bottom: 50px;
+    color: #005a70;
+    line-height: 1.6;
+}
